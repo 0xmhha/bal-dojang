@@ -15,6 +15,8 @@ const elements = {
   placeList: document.getElementById("place-list"),
 };
 
+const state = { indoorOnly: false };
+
 function isNonEmptyString(value) {
   return typeof value === "string" && value.trim() !== "";
 }
@@ -176,14 +178,22 @@ function regionFromHash(regions) {
   return regions.includes(fromHash) ? fromHash : regions[0];
 }
 
-const state = { indoorOnly: false };
-
 function bindIndoorToggle(onChange) {
   const toggle = document.getElementById("indoor-toggle");
   toggle.addEventListener("click", () => {
     state.indoorOnly = !state.indoorOnly;
     toggle.setAttribute("aria-pressed", String(state.indoorOnly));
     onChange();
+  });
+}
+
+function updateRegionCounts(places) {
+  elements.regionList.querySelectorAll(".region-button").forEach((button) => {
+    const inRegion = placesIn(button.dataset.region, places);
+    const count = state.indoorOnly ? inRegion.filter((place) => place.indoor).length : inRegion.length;
+    const [, badge, hidden] = button.children;
+    badge.textContent = String(count);
+    hidden.textContent = ` ${count}곳`;
   });
 }
 
@@ -203,7 +213,10 @@ function start({ regions, places }) {
     ...regions.map((region) => createRegionButton(region, placesIn(region, places).length, select)),
   );
   window.addEventListener("hashchange", () => renderRegion(regionFromHash(regions), places));
-  bindIndoorToggle(() => renderRegion(regionFromHash(regions), places));
+  bindIndoorToggle(() => {
+    updateRegionCounts(places);
+    renderRegion(regionFromHash(regions), places);
+  });
   renderRegion(regionFromHash(regions), places);
 }
 
