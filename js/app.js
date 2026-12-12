@@ -131,10 +131,22 @@ function announce(message) {
   elements.announcer.textContent = message;
 }
 
+// Scroll only the region row (not the page) so the selected button is visible.
+function keepInView(button) {
+  const list = elements.regionList;
+  const left = button.offsetLeft - list.offsetLeft;
+  const right = left + button.offsetWidth;
+  if (left < list.scrollLeft || right > list.scrollLeft + list.clientWidth) {
+    list.scrollLeft = left - (list.clientWidth - button.offsetWidth) / 2;
+  }
+}
+
 function renderRegion(region, places) {
   const matches = placesIn(region, places);
   elements.regionList.querySelectorAll(".region-button").forEach((button) => {
-    button.setAttribute("aria-pressed", String(button.dataset.region === region));
+    const selected = button.dataset.region === region;
+    button.setAttribute("aria-pressed", String(selected));
+    if (selected) keepInView(button);
   });
   elements.heading.textContent = `${region}에서 갈 만한 곳`;
   elements.placeList.replaceChildren(...matches.map(createPlaceCard));

@@ -97,7 +97,34 @@ main {
   gap: var(--space-2);
 }
 
+/* Narrow screens: one row that scrolls sideways so cards stay on the first screen.
+   The row bleeds to the screen edges; padding keeps focus rings from being clipped. */
+@media (max-width: 640px) {
+  .region-list {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    scroll-snap-type: x proximity;
+    scroll-padding-inline: var(--space-5);
+    margin-inline: calc(-1 * var(--space-5));
+    padding: var(--space-1) var(--space-5) var(--space-2);
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .region-list::-webkit-scrollbar {
+    display: none;
+  }
+
+  .region-button {
+    flex: 0 0 auto;
+    scroll-snap-align: start;
+    padding-inline: var(--space-4);
+  }
+}
+
 .region-button {
+  /* Contains the absolutely positioned .visually-hidden label inside the scroll row. */
+  position: relative;
   display: inline-flex;
   align-items: center;
   gap: var(--space-2);
