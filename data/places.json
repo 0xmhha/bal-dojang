@@ -350,6 +350,41 @@
       "desc": "온달산성과 온달 설화를 모은 관광지",
       "kind": "유적",
       "source": "https://www.danyang.go.kr/tour/1926?action=read&action-value=0a06bf9677c7428a5cda2a82695c8088"
+    },
+    {
+      "region": "제주",
+      "name": "한라산",
+      "desc": "백록담 분화구를 품은 남한에서 가장 높은 산",
+      "kind": "산",
+      "source": "https://www.jeju.go.kr/geopark/intro/worldnatural/hallasan.htm"
+    },
+    {
+      "region": "제주",
+      "name": "성산일출봉",
+      "desc": "해 뜨는 오름으로 불리는 바닷가 응회구",
+      "kind": "오름",
+      "source": "https://www.jeju.go.kr/geopark/intro/worldnatural/seongsan.htm"
+    },
+    {
+      "region": "제주",
+      "name": "만장굴",
+      "desc": "제주에서 가장 큰 2~3층 구조의 용암동굴",
+      "kind": "동굴",
+      "source": "https://www.jeju.go.kr/geopark/intro/worldnatural/manganggul.htm"
+    },
+    {
+      "region": "제주",
+      "name": "우도",
+      "desc": "흰 홍조단괴 백사장 서빈백사가 있는 섬",
+      "kind": "섬",
+      "source": "https://www.jeju.go.kr/geopark/intro/udo/intro.htm"
+    },
+    {
+      "region": "제주",
+      "name": "비자림",
+      "desc": "세계적 규모의 비자나무 숲, 천연기념물",
+      "kind": "숲",
+      "source": "https://ko.wikipedia.org/wiki/%EC%A0%9C%EC%A3%BC_%ED%8F%89%EB%8C%80%EB%A6%AC_%EB%B9%84%EC%9E%90%EB%82%98%EB%AC%B4_%EC%88%B2"
     }
   ]
 }
