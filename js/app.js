@@ -1,0 +1,178 @@
+"use strict";
+
+const DATA_URL = "data/places.json";
+const LOAD_TIMEOUT_MS = 10000;
+const PLACE_TEXT_FIELDS = ["region", "name", "desc", "kind"];
+const EXTERNAL_ICON =
+  '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">' +
+  '<path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>';
+
+const elements = {
+  regionList: document.getElementById("region-list"),
+  heading: document.getElementById("places-heading"),
+  status: document.getElementById("status"),
+  announcer: document.getElementById("announcer"),
+  placeList: document.getElementById("place-list"),
+};
+
+function isNonEmptyString(value) {
+  return typeof value === "string" && value.trim() !== "";
+}
+
+function isValidPlace(place) {
+  return place !== null
+    && typeof place === "object"
+    && PLACE_TEXT_FIELDS.every((field) => isNonEmptyString(place[field]));
+}
+
+function parseData(data) {
+  if (data === null || typeof data !== "object") {
+    throw new Error("데이터가 객체가 아닙니다");
+  }
+  if (!Array.isArray(data.regions) || !Array.isArray(data.places)) {
+    throw new Error("regions 또는 places 배열이 없습니다");
+  }
+  return {
+    regions: data.regions.filter(isNonEmptyString),
+    places: data.places.filter(isValidPlace),
+  };
+}
+
+async function loadData(url) {
+  const response = await fetch(url, { signal: AbortSignal.timeout(LOAD_TIMEOUT_MS) });
+  if (!response.ok) {
+    throw new Error(`${url} 응답 ${response.status}`);
+  }
+  return parseData(await response.json());
+}
+
+function placesIn(region, places) {
+  return places.filter((place) => place.region === region);
+}
+
+function isSafeUrl(value) {
+  try {
+    return new URL(value).protocol === "https:";
+  } catch {
+    return false;
+  }
+}
+
+function createElement(tag, className, text) {
+  const node = document.createElement(tag);
+  if (className) node.className = className;
+  if (text !== undefined) node.textContent = text;
+  return node;
+}
+
+function createRegionButton(region, count, onSelect) {
+  const button = createElement("button", "region-button");
+  button.type = "button";
+  button.dataset.region = region;
+  button.setAttribute("aria-pressed", "false");
+  const badge = createElement("span", "region-count", String(count));
+  badge.setAttribute("aria-hidden", "true");
+  button.append(
+    createElement("span", "", region),
+    badge,
+    createElement("span", "visually-hidden", ` ${count}곳`),
+  );
+  button.addEventListener("click", () => onSelect(region));
+  return button;
+}
+
+function createPlaceCard(place) {
+  const item = createElement("li");
+  const card = createElement("article", "place-card");
+  card.append(
+    createElement("span", "place-kind", place.kind),
+    createElement("h3", "place-name", place.name),
+    createElement("p", "place-desc", place.desc),
+  );
+  if (isSafeUrl(place.source)) {
+    const link = createElement("a", "place-source");
+    link.href = place.source;
+    link.target = "_blank";
+    link.rel = "noopener noreferrer";
+    link.textContent = "자세히 보기";
+    link.insertAdjacentHTML("beforeend", EXTERNAL_ICON);
+    link.setAttribute("aria-label", `${place.name} 자세히 보기 (새 창)`);
+    card.append(link);
+  }
+  item.append(card);
+  return item;
+}
+
+function showStatus(message, action) {
+  elements.status.replaceChildren(createElement("span", "", message));
+  if (action) elements.status.append(action);
+  elements.status.hidden = false;
+}
+
+function hideStatus() {
+  elements.status.replaceChildren();
+  elements.status.hidden = true;
+}
+
+function announce(message) {
+  elements.announcer.textContent = message;
+}
+
+function renderRegion(region, places) {
+  const matches = placesIn(region, places);
+  elements.regionList.querySelectorAll(".region-button").forEach((button) => {
+    button.setAttribute("aria-pressed", String(button.dataset.region === region));
+  });
+  elements.heading.textContent = `${region}에서 갈 만한 곳`;
+  elements.placeList.replaceChildren(...matches.map(createPlaceCard));
+  if (matches.length === 0) {
+    const message = `${region} 장소는 아직 준비 중이에요. 곧 채워 둘게요.`;
+    showStatus(message);
+    announce(message);
+  } else {
+    hideStatus();
+    announce(`${region}에서 갈 만한 곳 ${matches.length}곳`);
+  }
+}
+
+function regionFromHash(regions) {
+  let fromHash = "";
+  try {
+    fromHash = decodeURIComponent(window.location.hash.slice(1));
+  } catch {
+    fromHash = "";
+  }
+  return regions.includes(fromHash) ? fromHash : regions[0];
+}
+
+function start({ regions, places }) {
+  if (regions.length === 0) {
+    showStatus("등록된 지역이 없어요.");
+    return;
+  }
+  const select = (region) => {
+    const hash = `#${encodeURIComponent(region)}`;
+    if (window.location.hash !== hash) {
+      window.history.replaceState(null, "", hash);
+    }
+    renderRegion(region, places);
+  };
+  elements.regionList.replaceChildren(
+    ...regions.map((region) => createRegionButton(region, placesIn(region, places).length, select)),
+  );
+  window.addEventListener("hashchange", () => renderRegion(regionFromHash(regions), places));
+  renderRegion(regionFromHash(regions), places);
+}
+
+function showLoadError() {
+  const message = window.location.protocol === "file:"
+    ? "여행지 정보를 불러오지 못했어요. 파일을 직접 열면 데이터를 읽을 수 없으니 로컬 웹 서버로 열어 주세요."
+    : "여행지 정보를 불러오지 못했어요. 잠시 후 다시 시도해 주세요.";
+  const retry = createElement("button", "retry-button", "다시 시도");
+  retry.type = "button";
+  retry.addEventListener("click", () => window.location.reload());
+  showStatus(message, retry);
+  announce(message);
+}
+
+loadData(DATA_URL).then(start, showLoadError);
