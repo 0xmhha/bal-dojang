@@ -167,6 +167,25 @@ main {
   background: #FFFFFF;
 }
 
+.indoor-toggle {
+  min-height: 44px;
+  margin-top: var(--space-3);
+  padding: 0 var(--space-4);
+  font: inherit;
+  font-weight: 500;
+  color: var(--color-primary-deep);
+  background: #FFFFFF;
+  border: 1px solid var(--color-primary-deep);
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+.indoor-toggle[aria-pressed="true"] {
+  color: #FFFFFF;
+  background: var(--color-primary-strong);
+  border-color: var(--color-primary-strong);
+}
+
 :focus-visible {
   outline: 3px solid var(--color-ring);
   outline-offset: 2px;
