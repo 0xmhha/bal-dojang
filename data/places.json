@@ -1,5 +1,5 @@
 {
-  "regions": ["서울", "부산", "강릉", "제주"],
+  "regions": ["서울", "부산", "강릉", "수원", "전주", "여수", "통영", "경주", "공주", "단양", "제주"],
   "places": [
     {
       "region": "서울",
@@ -105,6 +105,251 @@
       "desc": "동해 오징어와 생선, 건어물을 파는 수산시장",
       "kind": "시장",
       "source": "https://www.gn.go.kr/tour/prog/lod/Sights/S03/sub02_04_01/view.do?cid=8163"
+    },
+    {
+      "region": "수원",
+      "name": "수원화성",
+      "desc": "정약용이 설계해 1796년 완공한 세계유산 성곽",
+      "kind": "성곽",
+      "source": "https://www.suwon.go.kr/sw-www/sw-visitsuwon/sw-visitsuwon-01/sw-visitsuwon-01-01/sw-visitsuwon-01-01-01.jsp"
+    },
+    {
+      "region": "수원",
+      "name": "화성행궁",
+      "desc": "임금이 행차 때 머물던 국내 최대 규모 행궁",
+      "kind": "궁궐",
+      "source": "https://www.suwon.go.kr/sw-www/sw-visitsuwon/sw-visitsuwon-01/sw-visitsuwon-01-02/sw-visitsuwon-01-02-01.jsp"
+    },
+    {
+      "region": "수원",
+      "name": "수원화성박물관",
+      "desc": "모형과 유물로 화성 축성을 살펴보는 박물관",
+      "kind": "박물관",
+      "source": "https://www.suwon.go.kr/sw-www/sw-visitsuwon/sw-visitsuwon-01/sw-visitsuwon-01-04/sw-visitsuwon-01-04-02.jsp"
+    },
+    {
+      "region": "수원",
+      "name": "광교호수공원",
+      "desc": "국내 최대 도심 호수공원, 긴 순환 산책로",
+      "kind": "공원",
+      "source": "https://www.suwon.go.kr/sw-www/sw-visitsuwon/sw-visitsuwon-01/sw-visitsuwon-01-03.jsp"
+    },
+    {
+      "region": "수원",
+      "name": "일월수목원",
+      "desc": "2023년 문을 연 평지형 도심 수목원",
+      "kind": "수목원",
+      "source": "https://www.suwon.go.kr/sw-www/sw-visitsuwon/sw-visitsuwon-01/sw-visitsuwon-01-06/sw-visitsuwon-01-06-01.jsp"
+    },
+    {
+      "region": "전주",
+      "name": "전주한옥마을",
+      "desc": "국내 최대 규모의 한옥 밀집 마을",
+      "kind": "마을",
+      "source": "https://tour.jeonju.go.kr/board/view.jeonju?boardId=BBS_0000003&menuCd=DOM_000000101006003000&dataSid=16109"
+    },
+    {
+      "region": "전주",
+      "name": "경기전",
+      "desc": "조선 왕조 발상지 전주에 세운 태조의 진전",
+      "kind": "유적",
+      "source": "https://tour.jeonju.go.kr/board/view.jeonju?boardId=BBS_0000003&menuCd=DOM_000000101006001000&dataSid=10115"
+    },
+    {
+      "region": "전주",
+      "name": "전동성당",
+      "desc": "명동성당 설계자가 지어 1914년 완공한 성당",
+      "kind": "성당",
+      "source": "https://tour.jeonju.go.kr/board/view.jeonju?boardId=BBS_0000003&menuCd=DOM_000000101006001000&dataSid=9752"
+    },
+    {
+      "region": "전주",
+      "name": "남부시장",
+      "desc": "1905년 문을 연 전주 대표 전통시장",
+      "kind": "시장",
+      "source": "https://tour.jeonju.go.kr/board/view.jeonju?boardId=BBS_0000003&menuCd=DOM_000000101006003000&dataSid=16084"
+    },
+    {
+      "region": "전주",
+      "name": "덕진공원",
+      "desc": "전주 8경 덕진채련으로 이름난 연못 공원",
+      "kind": "공원",
+      "source": "https://tour.jeonju.go.kr/board/view.jeonju?boardId=BBS_0000003&menuCd=DOM_000000101006003000&dataSid=9772"
+    },
+    {
+      "region": "여수",
+      "name": "오동도",
+      "desc": "동백나무가 울창해 동백섬으로도 불리는 섬",
+      "kind": "섬",
+      "source": "https://www.yeosu.go.kr/tour/travel/10tour/odongdo"
+    },
+    {
+      "region": "여수",
+      "name": "향일암",
+      "desc": "돌산도 끝자락의 4대 관음기도 도량",
+      "kind": "사찰",
+      "source": "https://www.yeosu.go.kr/tour/travel/10tour/hyangilam"
+    },
+    {
+      "region": "여수",
+      "name": "진남관",
+      "desc": "1599년 세운 현존 최대 지방관아 건물",
+      "kind": "유적",
+      "source": "https://www.yeosu.go.kr/tour/travel/10tour/jinnamgwan"
+    },
+    {
+      "region": "여수",
+      "name": "여수세계박람회장",
+      "desc": "2012 세계박람회장이 바뀐 해양레저관광지",
+      "kind": "공원",
+      "source": "https://www.yeosu.go.kr/tour/travel/10tour/yeosu_expo"
+    },
+    {
+      "region": "여수",
+      "name": "영취산",
+      "desc": "봄이면 진달래로 물들고 여수가 한눈에 보이는 산",
+      "kind": "산",
+      "source": "https://www.yeosu.go.kr/tour/travel/10tour/yeongchwisan"
+    },
+    {
+      "region": "통영",
+      "name": "미륵산",
+      "desc": "한려수도의 섬들을 내려다보는 통영 수호산",
+      "kind": "산",
+      "source": "https://www.utour.go.kr/00056/00059/00078.web?amode=view&idx=1728"
+    },
+    {
+      "region": "통영",
+      "name": "소매물도",
+      "desc": "물때에 등대섬까지 걸어서 건너는 섬",
+      "kind": "섬",
+      "source": "https://www.utour.go.kr/00056/00059/00078.web?amode=view&idx=1730"
+    },
+    {
+      "region": "통영",
+      "name": "동피랑벽화마을",
+      "desc": "언덕 골목마다 벽화가 그려진 통영항 마을",
+      "kind": "마을",
+      "source": "https://www.utour.go.kr/00056/00058/00072.web?amode=view&idx=1639"
+    },
+    {
+      "region": "통영",
+      "name": "삼도수군통제영",
+      "desc": "조선 삼도 수군을 총괄하던 수군 본영",
+      "kind": "유적",
+      "source": "https://www.utour.go.kr/00056/00350/00351.web?amode=view&idx=1698"
+    },
+    {
+      "region": "통영",
+      "name": "달아공원",
+      "desc": "국내에서 손꼽히는 일몰 전망 공원",
+      "kind": "공원",
+      "source": "https://www.utour.go.kr/00056/00059/00078.web?amode=view&idx=1731"
+    },
+    {
+      "region": "경주",
+      "name": "불국사",
+      "desc": "석굴암과 함께 세계유산에 오른 신라 사찰",
+      "kind": "사찰",
+      "source": "https://www.gyeongju.go.kr/tour/page.do?mnu_uid=4717&area_uid=79&cmd=2"
+    },
+    {
+      "region": "경주",
+      "name": "대릉원",
+      "desc": "신라 고분 23기가 모여 있는 고분 공원",
+      "kind": "고분",
+      "source": "https://www.gyeongju.go.kr/tour/page.do?mnu_uid=4716&area_uid=203&cmd=2"
+    },
+    {
+      "region": "경주",
+      "name": "첨성대",
+      "desc": "선덕여왕 때 세웠다고 보는 동양 최고 천문대",
+      "kind": "유적",
+      "source": "https://www.gyeongju.go.kr/tour/page.do?mnu_uid=4716&area_uid=47&cmd=2"
+    },
+    {
+      "region": "경주",
+      "name": "동궁과 월지",
+      "desc": "신라 왕자들이 머물던 별궁과 연못 월지",
+      "kind": "궁궐",
+      "source": "https://www.gyeongju.go.kr/tour/page.do?mnu_uid=4716&area_uid=50&cmd=2"
+    },
+    {
+      "region": "경주",
+      "name": "양동마을",
+      "desc": "세계유산에 오른 손씨·이씨 집성촌",
+      "kind": "마을",
+      "source": "https://www.gyeongju.go.kr/tour/page.do?mnu_uid=4720&area_uid=106&cmd=2"
+    },
+    {
+      "region": "공주",
+      "name": "공산성",
+      "desc": "웅진백제를 지킨 백제의 대표 왕성",
+      "kind": "성곽",
+      "source": "https://www.gongju.go.kr/prog/tursmCn/tour/sub02_01_04/view.do?cntno=14"
+    },
+    {
+      "region": "공주",
+      "name": "무령왕릉과 왕릉원",
+      "desc": "1971년 온전한 모습으로 발굴된 백제 왕릉",
+      "kind": "고분",
+      "source": "https://www.gongju.go.kr/prog/tursmCn/tour/sub02_01_06/view.do?cntno=16"
+    },
+    {
+      "region": "공주",
+      "name": "마곡사",
+      "desc": "백범이 은거했던 태화산의 조계종 본사",
+      "kind": "사찰",
+      "source": "https://www.gongju.go.kr/prog/tursmCn/tour/sub02_01_07/view.do?cntno=25"
+    },
+    {
+      "region": "공주",
+      "name": "국립공주박물관",
+      "desc": "무령왕릉실과 충남 고대사를 담은 박물관",
+      "kind": "박물관",
+      "source": "https://www.gongju.go.kr/prog/tursmCn/tour/sub02_02_01/view.do?cntno=29"
+    },
+    {
+      "region": "공주",
+      "name": "고마나루",
+      "desc": "곰 전설이 깃든 금강 가 솔밭과 옛 나루",
+      "kind": "유적",
+      "source": "https://www.gongju.go.kr/prog/tursmCn/tour/sub02_01_05/view.do?cntno=15"
+    },
+    {
+      "region": "단양",
+      "name": "도담삼봉",
+      "desc": "남한강 한가운데 바위 봉우리 셋이 솟은 명승",
+      "kind": "명승",
+      "source": "https://www.danyang.go.kr/tour/1916?action=read&action-value=6e0b0cc3a1053e19956fdd74bb7818b6"
+    },
+    {
+      "region": "단양",
+      "name": "만천하스카이워크",
+      "desc": "백두대간 명산을 사방으로 보는 원형 전망대",
+      "kind": "전망대",
+      "source": "https://www.danyang.go.kr/tour/1926?action=read&action-value=91b3aa3cf33d08393bb7577c1d829dcf"
+    },
+    {
+      "region": "단양",
+      "name": "고수동굴",
+      "desc": "5억 년 전 퇴적암에 생긴 석회암 동굴",
+      "kind": "동굴",
+      "source": "https://www.danyang.go.kr/tour/1930?action=read&action-value=8f84f035acfafe3dda868eee27dc1efc"
+    },
+    {
+      "region": "단양",
+      "name": "단양구경시장",
+      "desc": "단양마늘 먹거리로 이름난 관광형 시장",
+      "kind": "시장",
+      "source": "https://www.danyang.go.kr/tour/1944?action=read&action-value=f40c955214202643e20d772efedeebf8"
+    },
+    {
+      "region": "단양",
+      "name": "온달관광지",
+      "desc": "온달산성과 온달 설화를 모은 관광지",
+      "kind": "유적",
+      "source": "https://www.danyang.go.kr/tour/1926?action=read&action-value=0a06bf9677c7428a5cda2a82695c8088"
     }
   ]
 }
