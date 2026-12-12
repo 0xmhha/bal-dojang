@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640" role="img"><title>단양구경시장 먹거리 골목 그림</title>
+<rect width="960" height="640" fill="#FFF7ED"/>
+<rect y="500" width="960" height="140" fill="#FED7AA"/>
+<g fill="#FDBA74"><rect x="60" y="300" width="250" height="200"/><rect x="355" y="300" width="250" height="200"/><rect x="650" y="300" width="250" height="200"/></g>
+<g fill="#C2410C"><path d="M40 300 L80 230 H290 L330 300Z"/><path d="M335 300 L375 230 H585 L625 300Z"/><path d="M630 300 L670 230 H880 L920 300Z"/></g>
+<g fill="#9A3412"><rect x="100" y="380" width="170" height="20" rx="6"/><rect x="395" y="380" width="170" height="20" rx="6"/><rect x="690" y="380" width="170" height="20" rx="6"/></g>
+<g fill="#EA580C"><circle cx="140" cy="360" r="16"/><circle cx="185" cy="360" r="16"/><circle cx="230" cy="360" r="16"/><circle cx="435" cy="360" r="16"/><circle cx="480" cy="360" r="16"/><circle cx="525" cy="360" r="16"/><circle cx="730" cy="360" r="16"/><circle cx="775" cy="360" r="16"/><circle cx="820" cy="360" r="16"/></g>
+</svg>

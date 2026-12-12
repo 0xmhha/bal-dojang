@@ -116,8 +116,52 @@ function createPlaceCard(place) {
     link.setAttribute("aria-label", `${place.name} 자세히 보기 (새 창)`);
     card.append(link);
   }
+  const photo = createPhoto(place);
+  if (photo) card.prepend(photo);
   item.append(card);
   return item;
+}
+
+function isSafeImageSrc(value) {
+  return typeof value === "string"
+    && (isSafeUrl(value) || isLocalImage(value));
+}
+
+function isLocalImage(value) {
+  return /^images\/[a-z0-9-]+\.svg$/.test(value);
+}
+
+function createCredit(place) {
+  if (!isNonEmptyString(place.credit)) return null;
+  if (!isSafeUrl(place.credit_url)) {
+    return createElement("figcaption", "place-credit", place.credit);
+  }
+  const link = createElement("a", "", place.credit);
+  link.href = place.credit_url;
+  link.target = "_blank";
+  link.rel = "noopener noreferrer";
+  const caption = createElement("figcaption", "place-credit");
+  caption.append(link);
+  return caption;
+}
+
+function createPhoto(place) {
+  if (!isSafeImageSrc(place.image)) return null;
+  const figure = createElement("figure", "place-photo");
+  const image = createElement("img");
+  image.src = place.image;
+  image.alt = isLocalImage(place.image)
+    ? `${place.name} 분위기를 그린 그림`
+    : `${place.name} 사진`;
+  image.loading = "lazy";
+  image.decoding = "async";
+  image.width = 960;
+  image.height = 640;
+  image.addEventListener("error", () => figure.remove());
+  figure.append(image);
+  const credit = createCredit(place);
+  if (credit) figure.append(credit);
+  return figure;
 }
 
 function showStatus(message, action) {

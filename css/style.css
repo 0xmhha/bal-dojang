@@ -360,3 +360,36 @@ main {
     transform: none;
   }
 }
+
+.place-photo {
+  margin: calc(-1 * var(--space-5)) calc(-1 * var(--space-5)) 0;
+  overflow: hidden;
+  border-radius: calc(var(--radius) - 1px) calc(var(--radius) - 1px) 0 0;
+  background: var(--color-primary-soft);
+}
+
+.place-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+}
+
+.place-credit {
+  padding: var(--space-1) var(--space-5);
+  font-size: 0.75rem;
+  line-height: 1.4;
+  color: var(--color-muted-foreground);
+  background: var(--color-card);
+}
+
+.place-credit a {
+  color: inherit;
+  text-decoration: underline;
+}
+
+.place-credit a:focus-visible {
+  outline: 3px solid var(--color-ring);
+  outline-offset: 2px;
+}

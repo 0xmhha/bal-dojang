@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640" role="img"><title>통영 미륵산 정상에서 본 한려수도 그림</title>
+<rect width="960" height="640" fill="#FFF7ED"/>
+<rect y="330" width="960" height="310" fill="#FED7AA"/>
+<g fill="#FFFFFF" opacity="0.7"><rect x="140" y="400" width="200" height="8" rx="4"/><rect x="620" y="430" width="180" height="8" rx="4"/></g>
+<path d="M60 335 Q130 290 200 335Z" fill="#FDBA74"/>
+<path d="M300 335 Q380 270 470 335Z" fill="#FDBA74"/>
+<path d="M560 335 Q620 300 680 335Z" fill="#FDBA74"/>
+<path d="M760 335 Q840 285 920 335Z" fill="#FDBA74"/>
+<path d="M0 640 V520 L240 360 L380 450 L480 400 L700 560 L960 500 V640Z" fill="#C2410C"/>
+<path d="M0 640 V590 Q300 520 600 600 Q800 640 960 600 V640Z" fill="#9A3412"/>
+<path d="M240 360 v-50 l40 14 l-40 14" fill="#EA580C"/>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640" role="img"><title>여수 영취산 진달래 그림</title>
+<rect width="960" height="640" fill="#FFF7ED"/>
+<circle cx="170" cy="120" r="50" fill="#FDBA74"/>
+<path d="M0 420 L220 260 L400 360 L560 150 L780 330 L960 240 V640 H0Z" fill="#FED7AA"/>
+<path d="M0 500 L260 320 L480 440 L640 260 L960 460 V640 H0Z" fill="#FDBA74"/>
+<path d="M0 560 Q240 450 480 530 T960 520 V640 H0Z" fill="#EA580C"/>
+<g fill="#C2410C"><circle cx="120" cy="520" r="22"/><circle cx="210" cy="560" r="26"/><circle cx="330" cy="500" r="20"/>
+<circle cx="450" cy="560" r="28"/><circle cx="560" cy="510" r="22"/><circle cx="670" cy="550" r="26"/>
+<circle cx="780" cy="500" r="20"/><circle cx="880" cy="560" r="28"/></g>
+<g fill="#FFFFFF" opacity="0.8"><circle cx="150" cy="400" r="9"/><circle cx="410" cy="330" r="9"/><circle cx="590" cy="260" r="9"/><circle cx="720" cy="400" r="9"/></g>
+<g fill="#9A3412"><circle cx="90" cy="610" r="14"/><circle cx="300" cy="615" r="14"/><circle cx="520" cy="612" r="14"/><circle cx="760" cy="612" r="14"/></g>
+</svg>
