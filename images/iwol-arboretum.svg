@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640" role="img"><title>일월수목원 그림</title>
+<rect width="960" height="640" fill="#FFF7ED"/>
+<circle cx="800" cy="130" r="60" fill="#FDBA74"/>
+<path d="M0 470 Q240 400 480 450 T960 430 V640 H0Z" fill="#FFEDD5"/>
+<path d="M0 520 Q300 470 600 510 T960 500 V640 H0Z" fill="#FED7AA"/>
+<path d="M300 480 A180 180 0 0 1 660 480Z" fill="#FFFFFF" stroke="#C2410C" stroke-width="8"/>
+<path d="M480 300V480M390 330V480M570 330V480M330 400H630" stroke="#C2410C" stroke-width="5" fill="none"/>
+<rect x="300" y="476" width="360" height="16" fill="#9A3412"/>
+<g fill="#EA580C"><rect x="116" y="400" width="14" height="110"/><circle cx="123" cy="380" r="62"/>
+<rect x="778" y="410" width="14" height="100"/><circle cx="785" cy="390" r="56"/></g>
+<g fill="#D97706"><rect x="215" y="440" width="10" height="70"/><circle cx="220" cy="425" r="38"/>
+<rect x="715" y="445" width="10" height="65"/><circle cx="720" cy="430" r="34"/></g>
+<g fill="#9A3412"><circle cx="60" cy="520" r="12"/><circle cx="880" cy="530" r="14"/><circle cx="900" cy="505" r="9"/></g>
+</svg>
