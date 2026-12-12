@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>발도장</title>
+  <meta name="description" content="어디 갈지 고민 될때, 내 여행의 기록">
+  <meta name="theme-color" content="#C2410C">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' fill='%23EA580C'%3E%3Cellipse cx='16' cy='20' rx='7' ry='9'/%3E%3Ccircle cx='8' cy='7' r='2.6'/%3E%3Ccircle cx='13.5' cy='4.5' r='2.6'/%3E%3Ccircle cx='19.5' cy='4.5' r='2.6'/%3E%3Ccircle cx='25' cy='7' r='2.6'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <h1 class="brand">
+        <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+          <ellipse cx="16" cy="20" rx="7" ry="9"/>
+          <circle cx="8" cy="7" r="2.6"/>
+          <circle cx="13.5" cy="4.5" r="2.6"/>
+          <circle cx="19.5" cy="4.5" r="2.6"/>
+          <circle cx="25" cy="7" r="2.6"/>
+        </svg>
+        발도장
+      </h1>
+      <p class="tagline">어디 갈지 고민 될때, 내 여행의 기록</p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section aria-labelledby="region-heading">
+      <h2 id="region-heading" class="section-label">어디로 갈까요?</h2>
+      <div id="region-list" class="region-list" role="group" aria-label="지역 선택"></div>
+    </section>
+
+    <section class="places" aria-labelledby="places-heading">
+      <p id="announcer" class="visually-hidden" role="status"></p>
+      <h2 id="places-heading" class="places-heading"></h2>
+      <p id="status" class="status">여행지 정보를 불러오는 중이에요…</p>
+      <ul id="place-list" class="place-list"></ul>
+    </section>
+  </main>
+
+  <script src="js/app.js" defer></script>
+</body>
+</html>

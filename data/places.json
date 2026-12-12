@@ -1,0 +1,110 @@
+{
+  "regions": ["서울", "부산", "강릉", "제주"],
+  "places": [
+    {
+      "region": "서울",
+      "name": "경복궁",
+      "desc": "1395년에 세운 조선에서 가장 큰 궁궐",
+      "kind": "궁궐",
+      "source": "https://korean.visitseoul.net/attractions/%EA%B2%BD%EB%B3%B5%EA%B6%81/KOP000072"
+    },
+    {
+      "region": "서울",
+      "name": "북촌한옥마을",
+      "desc": "경복궁과 창덕궁 사이, 사람이 사는 한옥 마을",
+      "kind": "마을",
+      "source": "https://korean.visitseoul.net/attractions/%EB%B6%81%EC%B4%8C%ED%95%9C%EC%98%A5%EB%A7%88%EC%9D%84_/261"
+    },
+    {
+      "region": "서울",
+      "name": "남산서울타워",
+      "desc": "남산 정상에서 서울을 360도로 내려다보는 탑",
+      "kind": "전망대",
+      "source": "https://korean.visitseoul.net/attractions/%EB%82%A8%EC%82%B0%EC%84%9C%EC%9A%B8%ED%83%80%EC%9B%8C/KOP000036"
+    },
+    {
+      "region": "서울",
+      "name": "국립중앙박물관",
+      "desc": "구석기부터 근대까지 한국 역사를 모은 박물관",
+      "kind": "박물관",
+      "source": "https://korean.visitseoul.net/attractions/%EA%B5%AD%EB%A6%BD%EC%A4%91%EC%95%99%EB%B0%95%EB%AC%BC%EA%B4%80/KOP000433"
+    },
+    {
+      "region": "서울",
+      "name": "북한산국립공원",
+      "desc": "능선과 계곡, 암벽까지 코스가 다양한 산",
+      "kind": "산",
+      "source": "https://korean.visitseoul.net/nature/%EB%B6%81%ED%95%9C%EC%82%B0%EA%B5%AD%EB%A6%BD%EA%B3%B5%EC%9B%90_/369"
+    },
+    {
+      "region": "부산",
+      "name": "해운대해수욕장",
+      "desc": "1.5km 백사장과 동백섬이 있는 부산 대표 해변",
+      "kind": "바다",
+      "source": "https://visitbusan.net/index.do?lang_cd=ko&menuCd=DOM_000000201001001000&uc_seq=373"
+    },
+    {
+      "region": "부산",
+      "name": "광안리해수욕장",
+      "desc": "광안대교 야경과 해양스포츠로 이름난 해변",
+      "kind": "바다",
+      "source": "https://visitbusan.net/index.do?lang_cd=ko&menuCd=DOM_000000201001001000&uc_seq=377"
+    },
+    {
+      "region": "부산",
+      "name": "감천문화마을",
+      "desc": "피란민의 산비탈 마을이 예술 마을로 바뀐 곳",
+      "kind": "마을",
+      "source": "https://visitbusan.net/index.do?lang_cd=ko&menuCd=DOM_000000201001001000&uc_seq=365"
+    },
+    {
+      "region": "부산",
+      "name": "해동용궁사",
+      "desc": "경내 어디서나 바다가 보이는 기장 해안의 절",
+      "kind": "사찰",
+      "source": "https://visitbusan.net/index.do?lang_cd=ko&menuCd=DOM_000000201001001000&uc_seq=261"
+    },
+    {
+      "region": "부산",
+      "name": "태종대",
+      "desc": "태종무열왕이 반한 영도 남쪽 끝 해안 절경",
+      "kind": "해안",
+      "source": "https://visitbusan.net/index.do?lang_cd=ko&menuCd=DOM_000000201001001000&uc_seq=258"
+    },
+    {
+      "region": "강릉",
+      "name": "경포해변",
+      "desc": "1.8km 백사장과 송림이 펼쳐진 동해안 최대 해변",
+      "kind": "바다",
+      "source": "https://www.gn.go.kr/tour/prog/lod/Sights/S01/sub02_02_01/view.do?cid=434"
+    },
+    {
+      "region": "강릉",
+      "name": "오죽헌",
+      "desc": "신사임당과 율곡 이이가 태어난 집",
+      "kind": "유적",
+      "source": "https://www.gn.go.kr/tour/prog/lod/Sights/S02/sub02_03_01/view.do?cid=721"
+    },
+    {
+      "region": "강릉",
+      "name": "정동진",
+      "desc": "광화문 정동쪽 바닷가 마을, 해돋이 명소",
+      "kind": "바다",
+      "source": "https://www.gn.go.kr/tour/prog/lod/Sights/S01/sub02_02_01/view.do?cid=1041"
+    },
+    {
+      "region": "강릉",
+      "name": "안목해변 커피거리",
+      "desc": "안목해변을 따라 카페가 늘어선 커피 거리",
+      "kind": "거리",
+      "source": "https://www.gn.go.kr/tour/prog/lod/Sights/S03/sub02_04_01/view.do?cid=8165"
+    },
+    {
+      "region": "강릉",
+      "name": "주문진수산시장",
+      "desc": "동해 오징어와 생선, 건어물을 파는 수산시장",
+      "kind": "시장",
+      "source": "https://www.gn.go.kr/tour/prog/lod/Sights/S03/sub02_04_01/view.do?cid=8163"
+    }
+  ]
+}
