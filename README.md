@@ -10,7 +10,7 @@
 
 ## 기능
 
-- 서울, 부산, 강릉, 제주 가운데 지역을 고르면 그 지역의 여행지 카드를 보여 줍니다.
+- 서울, 부산, 강릉, 수원, 전주, 여수, 통영, 경주, 공주, 단양, 제주 가운데 지역을 고르면 그 지역의 여행지 카드를 보여 줍니다. 지역은 도시(시·군) 단위이고, 도마다 대표 도시 하나를 넣었습니다.
 - 카드에는 장소의 종류, 이름, 한 줄 설명, 참고한 공식 관광 페이지 링크가 들어갑니다.
 - 고른 지역은 주소의 `#서울` 같은 해시에 남아 새로고침해도 유지됩니다.
 - 장소가 아직 없는 지역은 준비 중이라는 안내를 보여 줍니다. 제주 데이터는 따로 정리하고 있습니다.
@@ -41,7 +41,7 @@ design-system/bal-dojang/   디자인 기준 문서 (MASTER.md)
 
 ```json
 {
-  "regions": ["서울", "부산", "강릉", "제주"],
+  "regions": ["서울", "부산", "강릉", "수원", "...", "제주"],
   "places": [
     {
       "region": "서울",
@@ -71,6 +71,13 @@ design-system/bal-dojang/   디자인 기준 문서 (MASTER.md)
 - 서울: [서울 공식 관광정보 웹사이트](https://korean.visitseoul.net/)
 - 부산: [비짓부산](https://visitbusan.net/)
 - 강릉: [강릉시 관광포털](https://www.gn.go.kr/tour/)
+- 수원: [수원시 관광](https://www.suwon.go.kr/web/visitsuwon/index.do)
+- 전주: [비짓전주](https://tour.jeonju.go.kr/)
+- 여수: [여수시 관광](https://www.yeosu.go.kr/tour/)
+- 통영: [통영관광포털](https://www.utour.go.kr/)
+- 경주: [경주문화관광](https://www.gyeongju.go.kr/tour/)
+- 공주: [공주시 문화관광](https://www.gongju.go.kr/tour/)
+- 단양: [단양 문화관광](https://www.danyang.go.kr/tour/)
 
 ## 라이선스
 
