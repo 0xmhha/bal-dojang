@@ -38,8 +38,21 @@ function parseData(data) {
   };
 }
 
+// AbortSignal.timeout needs iOS Safari 16+; older phones fall back to AbortController.
+function timeoutSignal(ms) {
+  if (typeof AbortSignal !== "undefined" && typeof AbortSignal.timeout === "function") {
+    return AbortSignal.timeout(ms);
+  }
+  if (typeof AbortController === "function") {
+    const controller = new AbortController();
+    setTimeout(() => controller.abort(), ms);
+    return controller.signal;
+  }
+  return undefined;
+}
+
 async function loadData(url) {
-  const response = await fetch(url, { signal: AbortSignal.timeout(LOAD_TIMEOUT_MS) });
+  const response = await fetch(url, { signal: timeoutSignal(LOAD_TIMEOUT_MS) });
   if (!response.ok) {
     throw new Error(`${url} 응답 ${response.status}`);
   }
