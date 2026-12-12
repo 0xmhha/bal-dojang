@@ -4,6 +4,10 @@
 
 지역을 고르면 주말에 갈 만한 대표 여행지를 카드로 보여 주는 웹 앱입니다. 서버나 데이터베이스 없이 HTML, CSS, JavaScript만으로 동작합니다.
 
+바로 보기: <https://0xmhha.github.io/bal-dojang/>
+
+`main` 브랜치의 루트 폴더를 GitHub Pages로 배포합니다. `.nojekyll` 파일이 있어 Jekyll 변환 없이 파일을 그대로 올립니다.
+
 ## 기능
 
 - 서울, 부산, 강릉, 제주 가운데 지역을 고르면 그 지역의 여행지 카드를 보여 줍니다.
