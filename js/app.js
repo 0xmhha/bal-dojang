@@ -15,6 +15,8 @@ const elements = {
   placeList: document.getElementById("place-list"),
 };
 
+const state = { indoorOnly: false };
+
 function isNonEmptyString(value) {
   return typeof value === "string" && value.trim() !== "";
 }
@@ -34,7 +36,9 @@ function parseData(data) {
   }
   return {
     regions: data.regions.filter(isNonEmptyString),
-    places: data.places.filter(isValidPlace),
+    places: data.places
+      .filter(isValidPlace)
+      .map((place) => ({ ...place, indoor: place.indoor === true })),
   };
 }
 
@@ -142,7 +146,8 @@ function keepInView(button) {
 }
 
 function renderRegion(region, places) {
-  const matches = placesIn(region, places);
+  const inRegion = placesIn(region, places);
+  const matches = state.indoorOnly ? inRegion.filter((place) => place.indoor) : inRegion;
   elements.regionList.querySelectorAll(".region-button").forEach((button) => {
     const selected = button.dataset.region === region;
     button.setAttribute("aria-pressed", String(selected));
@@ -151,12 +156,15 @@ function renderRegion(region, places) {
   elements.heading.textContent = `${region}에서 갈 만한 곳`;
   elements.placeList.replaceChildren(...matches.map(createPlaceCard));
   if (matches.length === 0) {
-    const message = `${region} 장소는 아직 준비 중이에요. 곧 채워 둘게요.`;
+    const message = state.indoorOnly
+      ? `${region}에는 실내 장소가 아직 없어요. '실내만'을 끄면 모든 장소를 볼 수 있어요.`
+      : `${region} 장소는 아직 준비 중이에요. 곧 채워 둘게요.`;
     showStatus(message);
     announce(message);
   } else {
     hideStatus();
-    announce(`${region}에서 갈 만한 곳 ${matches.length}곳`);
+    const label = state.indoorOnly ? "갈 만한 실내 장소" : "갈 만한 곳";
+    announce(`${region}에서 ${label} ${matches.length}곳`);
   }
 }
 
@@ -168,6 +176,25 @@ function regionFromHash(regions) {
     fromHash = "";
   }
   return regions.includes(fromHash) ? fromHash : regions[0];
+}
+
+function bindIndoorToggle(onChange) {
+  const toggle = document.getElementById("indoor-toggle");
+  toggle.addEventListener("click", () => {
+    state.indoorOnly = !state.indoorOnly;
+    toggle.setAttribute("aria-pressed", String(state.indoorOnly));
+    onChange();
+  });
+}
+
+function updateRegionCounts(places) {
+  elements.regionList.querySelectorAll(".region-button").forEach((button) => {
+    const inRegion = placesIn(button.dataset.region, places);
+    const count = state.indoorOnly ? inRegion.filter((place) => place.indoor).length : inRegion.length;
+    const [, badge, hidden] = button.children;
+    badge.textContent = String(count);
+    hidden.textContent = ` ${count}곳`;
+  });
 }
 
 function start({ regions, places }) {
@@ -186,6 +213,10 @@ function start({ regions, places }) {
     ...regions.map((region) => createRegionButton(region, placesIn(region, places).length, select)),
   );
   window.addEventListener("hashchange", () => renderRegion(regionFromHash(regions), places));
+  bindIndoorToggle(() => {
+    updateRegionCounts(places);
+    renderRegion(regionFromHash(regions), places);
+  });
   renderRegion(regionFromHash(regions), places);
 }
 

@@ -6,385 +6,440 @@
       "name": "경복궁",
       "desc": "1395년에 세운 조선에서 가장 큰 궁궐",
       "kind": "궁궐",
-      "source": "https://korean.visitseoul.net/attractions/%EA%B2%BD%EB%B3%B5%EA%B6%81/KOP000072"
+      "source": "https://korean.visitseoul.net/attractions/%EA%B2%BD%EB%B3%B5%EA%B6%81/KOP000072",
+      "indoor": false
     },
     {
       "region": "서울",
       "name": "북촌한옥마을",
       "desc": "경복궁과 창덕궁 사이, 사람이 사는 한옥 마을",
       "kind": "마을",
-      "source": "https://korean.visitseoul.net/attractions/%EB%B6%81%EC%B4%8C%ED%95%9C%EC%98%A5%EB%A7%88%EC%9D%84_/261"
+      "source": "https://korean.visitseoul.net/attractions/%EB%B6%81%EC%B4%8C%ED%95%9C%EC%98%A5%EB%A7%88%EC%9D%84_/261",
+      "indoor": false
     },
     {
       "region": "서울",
       "name": "남산서울타워",
       "desc": "남산 정상에서 서울을 360도로 내려다보는 탑",
       "kind": "전망대",
-      "source": "https://korean.visitseoul.net/attractions/%EB%82%A8%EC%82%B0%EC%84%9C%EC%9A%B8%ED%83%80%EC%9B%8C/KOP000036"
+      "source": "https://korean.visitseoul.net/attractions/%EB%82%A8%EC%82%B0%EC%84%9C%EC%9A%B8%ED%83%80%EC%9B%8C/KOP000036",
+      "indoor": false
     },
     {
       "region": "서울",
       "name": "국립중앙박물관",
       "desc": "구석기부터 근대까지 한국 역사를 모은 박물관",
       "kind": "박물관",
-      "source": "https://korean.visitseoul.net/attractions/%EA%B5%AD%EB%A6%BD%EC%A4%91%EC%95%99%EB%B0%95%EB%AC%BC%EA%B4%80/KOP000433"
+      "source": "https://korean.visitseoul.net/attractions/%EA%B5%AD%EB%A6%BD%EC%A4%91%EC%95%99%EB%B0%95%EB%AC%BC%EA%B4%80/KOP000433",
+      "indoor": true
     },
     {
       "region": "서울",
       "name": "북한산국립공원",
       "desc": "능선과 계곡, 암벽까지 코스가 다양한 산",
       "kind": "산",
-      "source": "https://korean.visitseoul.net/nature/%EB%B6%81%ED%95%9C%EC%82%B0%EA%B5%AD%EB%A6%BD%EA%B3%B5%EC%9B%90_/369"
+      "source": "https://korean.visitseoul.net/nature/%EB%B6%81%ED%95%9C%EC%82%B0%EA%B5%AD%EB%A6%BD%EA%B3%B5%EC%9B%90_/369",
+      "indoor": false
     },
     {
       "region": "부산",
       "name": "해운대해수욕장",
       "desc": "1.5km 백사장과 동백섬이 있는 부산 대표 해변",
       "kind": "바다",
-      "source": "https://visitbusan.net/index.do?lang_cd=ko&menuCd=DOM_000000201001001000&uc_seq=373"
+      "source": "https://visitbusan.net/index.do?lang_cd=ko&menuCd=DOM_000000201001001000&uc_seq=373",
+      "indoor": false
     },
     {
       "region": "부산",
       "name": "광안리해수욕장",
       "desc": "광안대교 야경과 해양스포츠로 이름난 해변",
       "kind": "바다",
-      "source": "https://visitbusan.net/index.do?lang_cd=ko&menuCd=DOM_000000201001001000&uc_seq=377"
+      "source": "https://visitbusan.net/index.do?lang_cd=ko&menuCd=DOM_000000201001001000&uc_seq=377",
+      "indoor": false
     },
     {
       "region": "부산",
       "name": "감천문화마을",
       "desc": "피란민의 산비탈 마을이 예술 마을로 바뀐 곳",
       "kind": "마을",
-      "source": "https://visitbusan.net/index.do?lang_cd=ko&menuCd=DOM_000000201001001000&uc_seq=365"
+      "source": "https://visitbusan.net/index.do?lang_cd=ko&menuCd=DOM_000000201001001000&uc_seq=365",
+      "indoor": false
     },
     {
       "region": "부산",
       "name": "해동용궁사",
       "desc": "경내 어디서나 바다가 보이는 기장 해안의 절",
       "kind": "사찰",
-      "source": "https://visitbusan.net/index.do?lang_cd=ko&menuCd=DOM_000000201001001000&uc_seq=261"
+      "source": "https://visitbusan.net/index.do?lang_cd=ko&menuCd=DOM_000000201001001000&uc_seq=261",
+      "indoor": false
     },
     {
       "region": "부산",
       "name": "태종대",
       "desc": "태종무열왕이 반한 영도 남쪽 끝 해안 절경",
       "kind": "해안",
-      "source": "https://visitbusan.net/index.do?lang_cd=ko&menuCd=DOM_000000201001001000&uc_seq=258"
+      "source": "https://visitbusan.net/index.do?lang_cd=ko&menuCd=DOM_000000201001001000&uc_seq=258",
+      "indoor": false
     },
     {
       "region": "강릉",
       "name": "경포해변",
       "desc": "1.8km 백사장과 송림이 펼쳐진 동해안 최대 해변",
       "kind": "바다",
-      "source": "https://www.gn.go.kr/tour/prog/lod/Sights/S01/sub02_02_01/view.do?cid=434"
+      "source": "https://www.gn.go.kr/tour/prog/lod/Sights/S01/sub02_02_01/view.do?cid=434",
+      "indoor": false
     },
     {
       "region": "강릉",
       "name": "오죽헌",
       "desc": "신사임당과 율곡 이이가 태어난 집",
       "kind": "유적",
-      "source": "https://www.gn.go.kr/tour/prog/lod/Sights/S02/sub02_03_01/view.do?cid=721"
+      "source": "https://www.gn.go.kr/tour/prog/lod/Sights/S02/sub02_03_01/view.do?cid=721",
+      "indoor": false
     },
     {
       "region": "강릉",
       "name": "정동진",
       "desc": "광화문 정동쪽 바닷가 마을, 해돋이 명소",
       "kind": "바다",
-      "source": "https://www.gn.go.kr/tour/prog/lod/Sights/S01/sub02_02_01/view.do?cid=1041"
+      "source": "https://www.gn.go.kr/tour/prog/lod/Sights/S01/sub02_02_01/view.do?cid=1041",
+      "indoor": false
     },
     {
       "region": "강릉",
       "name": "안목해변 커피거리",
       "desc": "안목해변을 따라 카페가 늘어선 커피 거리",
       "kind": "거리",
-      "source": "https://www.gn.go.kr/tour/prog/lod/Sights/S03/sub02_04_01/view.do?cid=8165"
+      "source": "https://www.gn.go.kr/tour/prog/lod/Sights/S03/sub02_04_01/view.do?cid=8165",
+      "indoor": false
     },
     {
       "region": "강릉",
       "name": "주문진수산시장",
       "desc": "동해 오징어와 생선, 건어물을 파는 수산시장",
       "kind": "시장",
-      "source": "https://www.gn.go.kr/tour/prog/lod/Sights/S03/sub02_04_01/view.do?cid=8163"
+      "source": "https://www.gn.go.kr/tour/prog/lod/Sights/S03/sub02_04_01/view.do?cid=8163",
+      "indoor": false
     },
     {
       "region": "수원",
       "name": "수원화성",
       "desc": "정약용이 설계해 1796년 완공한 세계유산 성곽",
       "kind": "성곽",
-      "source": "https://www.suwon.go.kr/sw-www/sw-visitsuwon/sw-visitsuwon-01/sw-visitsuwon-01-01/sw-visitsuwon-01-01-01.jsp"
+      "source": "https://www.suwon.go.kr/sw-www/sw-visitsuwon/sw-visitsuwon-01/sw-visitsuwon-01-01/sw-visitsuwon-01-01-01.jsp",
+      "indoor": false
     },
     {
       "region": "수원",
       "name": "화성행궁",
       "desc": "임금이 행차 때 머물던 국내 최대 규모 행궁",
       "kind": "궁궐",
-      "source": "https://www.suwon.go.kr/sw-www/sw-visitsuwon/sw-visitsuwon-01/sw-visitsuwon-01-02/sw-visitsuwon-01-02-01.jsp"
+      "source": "https://www.suwon.go.kr/sw-www/sw-visitsuwon/sw-visitsuwon-01/sw-visitsuwon-01-02/sw-visitsuwon-01-02-01.jsp",
+      "indoor": false
     },
     {
       "region": "수원",
       "name": "수원화성박물관",
       "desc": "모형과 유물로 화성 축성을 살펴보는 박물관",
       "kind": "박물관",
-      "source": "https://www.suwon.go.kr/sw-www/sw-visitsuwon/sw-visitsuwon-01/sw-visitsuwon-01-04/sw-visitsuwon-01-04-02.jsp"
+      "source": "https://www.suwon.go.kr/sw-www/sw-visitsuwon/sw-visitsuwon-01/sw-visitsuwon-01-04/sw-visitsuwon-01-04-02.jsp",
+      "indoor": true
     },
     {
       "region": "수원",
       "name": "광교호수공원",
       "desc": "국내 최대 도심 호수공원, 긴 순환 산책로",
       "kind": "공원",
-      "source": "https://www.suwon.go.kr/sw-www/sw-visitsuwon/sw-visitsuwon-01/sw-visitsuwon-01-03.jsp"
+      "source": "https://www.suwon.go.kr/sw-www/sw-visitsuwon/sw-visitsuwon-01/sw-visitsuwon-01-03.jsp",
+      "indoor": false
     },
     {
       "region": "수원",
       "name": "일월수목원",
       "desc": "2023년 문을 연 평지형 도심 수목원",
       "kind": "수목원",
-      "source": "https://www.suwon.go.kr/sw-www/sw-visitsuwon/sw-visitsuwon-01/sw-visitsuwon-01-06/sw-visitsuwon-01-06-01.jsp"
+      "source": "https://www.suwon.go.kr/sw-www/sw-visitsuwon/sw-visitsuwon-01/sw-visitsuwon-01-06/sw-visitsuwon-01-06-01.jsp",
+      "indoor": false
     },
     {
       "region": "전주",
       "name": "전주한옥마을",
       "desc": "국내 최대 규모의 한옥 밀집 마을",
       "kind": "마을",
-      "source": "https://tour.jeonju.go.kr/board/view.jeonju?boardId=BBS_0000003&menuCd=DOM_000000101006003000&dataSid=16109"
+      "source": "https://tour.jeonju.go.kr/board/view.jeonju?boardId=BBS_0000003&menuCd=DOM_000000101006003000&dataSid=16109",
+      "indoor": false
     },
     {
       "region": "전주",
       "name": "경기전",
       "desc": "조선 왕조 발상지 전주에 세운 태조의 진전",
       "kind": "유적",
-      "source": "https://tour.jeonju.go.kr/board/view.jeonju?boardId=BBS_0000003&menuCd=DOM_000000101006001000&dataSid=10115"
+      "source": "https://tour.jeonju.go.kr/board/view.jeonju?boardId=BBS_0000003&menuCd=DOM_000000101006001000&dataSid=10115",
+      "indoor": false
     },
     {
       "region": "전주",
       "name": "전동성당",
       "desc": "명동성당 설계자가 지어 1914년 완공한 성당",
       "kind": "성당",
-      "source": "https://tour.jeonju.go.kr/board/view.jeonju?boardId=BBS_0000003&menuCd=DOM_000000101006001000&dataSid=9752"
+      "source": "https://tour.jeonju.go.kr/board/view.jeonju?boardId=BBS_0000003&menuCd=DOM_000000101006001000&dataSid=9752",
+      "indoor": true
     },
     {
       "region": "전주",
       "name": "남부시장",
       "desc": "1905년 문을 연 전주 대표 전통시장",
       "kind": "시장",
-      "source": "https://tour.jeonju.go.kr/board/view.jeonju?boardId=BBS_0000003&menuCd=DOM_000000101006003000&dataSid=16084"
+      "source": "https://tour.jeonju.go.kr/board/view.jeonju?boardId=BBS_0000003&menuCd=DOM_000000101006003000&dataSid=16084",
+      "indoor": false
     },
     {
       "region": "전주",
       "name": "덕진공원",
       "desc": "전주 8경 덕진채련으로 이름난 연못 공원",
       "kind": "공원",
-      "source": "https://tour.jeonju.go.kr/board/view.jeonju?boardId=BBS_0000003&menuCd=DOM_000000101006003000&dataSid=9772"
+      "source": "https://tour.jeonju.go.kr/board/view.jeonju?boardId=BBS_0000003&menuCd=DOM_000000101006003000&dataSid=9772",
+      "indoor": false
     },
     {
       "region": "여수",
       "name": "오동도",
       "desc": "동백나무가 울창해 동백섬으로도 불리는 섬",
       "kind": "섬",
-      "source": "https://www.yeosu.go.kr/tour/travel/10tour/odongdo"
+      "source": "https://www.yeosu.go.kr/tour/travel/10tour/odongdo",
+      "indoor": false
     },
     {
       "region": "여수",
       "name": "향일암",
       "desc": "돌산도 끝자락의 4대 관음기도 도량",
       "kind": "사찰",
-      "source": "https://www.yeosu.go.kr/tour/travel/10tour/hyangilam"
+      "source": "https://www.yeosu.go.kr/tour/travel/10tour/hyangilam",
+      "indoor": false
     },
     {
       "region": "여수",
       "name": "진남관",
       "desc": "1599년 세운 현존 최대 지방관아 건물",
       "kind": "유적",
-      "source": "https://www.yeosu.go.kr/tour/travel/10tour/jinnamgwan"
+      "source": "https://www.yeosu.go.kr/tour/travel/10tour/jinnamgwan",
+      "indoor": false
     },
     {
       "region": "여수",
       "name": "여수세계박람회장",
       "desc": "2012 세계박람회장이 바뀐 해양레저관광지",
       "kind": "공원",
-      "source": "https://www.yeosu.go.kr/tour/travel/10tour/yeosu_expo"
+      "source": "https://www.yeosu.go.kr/tour/travel/10tour/yeosu_expo",
+      "indoor": false
     },
     {
       "region": "여수",
       "name": "영취산",
       "desc": "봄이면 진달래로 물들고 여수가 한눈에 보이는 산",
       "kind": "산",
-      "source": "https://www.yeosu.go.kr/tour/travel/10tour/yeongchwisan"
+      "source": "https://www.yeosu.go.kr/tour/travel/10tour/yeongchwisan",
+      "indoor": false
     },
     {
       "region": "통영",
       "name": "미륵산",
       "desc": "한려수도의 섬들을 내려다보는 통영 수호산",
       "kind": "산",
-      "source": "https://www.utour.go.kr/00056/00059/00078.web?amode=view&idx=1728"
+      "source": "https://www.utour.go.kr/00056/00059/00078.web?amode=view&idx=1728",
+      "indoor": false
     },
     {
       "region": "통영",
       "name": "소매물도",
       "desc": "물때에 등대섬까지 걸어서 건너는 섬",
       "kind": "섬",
-      "source": "https://www.utour.go.kr/00056/00059/00078.web?amode=view&idx=1730"
+      "source": "https://www.utour.go.kr/00056/00059/00078.web?amode=view&idx=1730",
+      "indoor": false
     },
     {
       "region": "통영",
       "name": "동피랑벽화마을",
       "desc": "언덕 골목마다 벽화가 그려진 통영항 마을",
       "kind": "마을",
-      "source": "https://www.utour.go.kr/00056/00058/00072.web?amode=view&idx=1639"
+      "source": "https://www.utour.go.kr/00056/00058/00072.web?amode=view&idx=1639",
+      "indoor": false
     },
     {
       "region": "통영",
       "name": "삼도수군통제영",
       "desc": "조선 삼도 수군을 총괄하던 수군 본영",
       "kind": "유적",
-      "source": "https://www.utour.go.kr/00056/00350/00351.web?amode=view&idx=1698"
+      "source": "https://www.utour.go.kr/00056/00350/00351.web?amode=view&idx=1698",
+      "indoor": false
     },
     {
       "region": "통영",
       "name": "달아공원",
       "desc": "국내에서 손꼽히는 일몰 전망 공원",
       "kind": "공원",
-      "source": "https://www.utour.go.kr/00056/00059/00078.web?amode=view&idx=1731"
+      "source": "https://www.utour.go.kr/00056/00059/00078.web?amode=view&idx=1731",
+      "indoor": false
     },
     {
       "region": "경주",
       "name": "불국사",
       "desc": "석굴암과 함께 세계유산에 오른 신라 사찰",
       "kind": "사찰",
-      "source": "https://www.gyeongju.go.kr/tour/page.do?mnu_uid=4717&area_uid=79&cmd=2"
+      "source": "https://www.gyeongju.go.kr/tour/page.do?mnu_uid=4717&area_uid=79&cmd=2",
+      "indoor": false
     },
     {
       "region": "경주",
       "name": "대릉원",
       "desc": "신라 고분 23기가 모여 있는 고분 공원",
       "kind": "고분",
-      "source": "https://www.gyeongju.go.kr/tour/page.do?mnu_uid=4716&area_uid=203&cmd=2"
+      "source": "https://www.gyeongju.go.kr/tour/page.do?mnu_uid=4716&area_uid=203&cmd=2",
+      "indoor": false
     },
     {
       "region": "경주",
       "name": "첨성대",
       "desc": "선덕여왕 때 세웠다고 보는 동양 최고 천문대",
       "kind": "유적",
-      "source": "https://www.gyeongju.go.kr/tour/page.do?mnu_uid=4716&area_uid=47&cmd=2"
+      "source": "https://www.gyeongju.go.kr/tour/page.do?mnu_uid=4716&area_uid=47&cmd=2",
+      "indoor": false
     },
     {
       "region": "경주",
       "name": "동궁과 월지",
       "desc": "신라 왕자들이 머물던 별궁과 연못 월지",
       "kind": "궁궐",
-      "source": "https://www.gyeongju.go.kr/tour/page.do?mnu_uid=4716&area_uid=50&cmd=2"
+      "source": "https://www.gyeongju.go.kr/tour/page.do?mnu_uid=4716&area_uid=50&cmd=2",
+      "indoor": false
     },
     {
       "region": "경주",
       "name": "양동마을",
       "desc": "세계유산에 오른 손씨·이씨 집성촌",
       "kind": "마을",
-      "source": "https://www.gyeongju.go.kr/tour/page.do?mnu_uid=4720&area_uid=106&cmd=2"
+      "source": "https://www.gyeongju.go.kr/tour/page.do?mnu_uid=4720&area_uid=106&cmd=2",
+      "indoor": false
     },
     {
       "region": "공주",
       "name": "공산성",
       "desc": "웅진백제를 지킨 백제의 대표 왕성",
       "kind": "성곽",
-      "source": "https://www.gongju.go.kr/prog/tursmCn/tour/sub02_01_04/view.do?cntno=14"
+      "source": "https://www.gongju.go.kr/prog/tursmCn/tour/sub02_01_04/view.do?cntno=14",
+      "indoor": false
     },
     {
       "region": "공주",
       "name": "무령왕릉과 왕릉원",
       "desc": "1971년 온전한 모습으로 발굴된 백제 왕릉",
       "kind": "고분",
-      "source": "https://www.gongju.go.kr/prog/tursmCn/tour/sub02_01_06/view.do?cntno=16"
+      "source": "https://www.gongju.go.kr/prog/tursmCn/tour/sub02_01_06/view.do?cntno=16",
+      "indoor": false
     },
     {
       "region": "공주",
       "name": "마곡사",
       "desc": "백범이 은거했던 태화산의 조계종 본사",
       "kind": "사찰",
-      "source": "https://www.gongju.go.kr/prog/tursmCn/tour/sub02_01_07/view.do?cntno=25"
+      "source": "https://www.gongju.go.kr/prog/tursmCn/tour/sub02_01_07/view.do?cntno=25",
+      "indoor": false
     },
     {
       "region": "공주",
       "name": "국립공주박물관",
       "desc": "무령왕릉실과 충남 고대사를 담은 박물관",
       "kind": "박물관",
-      "source": "https://www.gongju.go.kr/prog/tursmCn/tour/sub02_02_01/view.do?cntno=29"
+      "source": "https://www.gongju.go.kr/prog/tursmCn/tour/sub02_02_01/view.do?cntno=29",
+      "indoor": true
     },
     {
       "region": "공주",
       "name": "고마나루",
       "desc": "곰 전설이 깃든 금강 가 솔밭과 옛 나루",
       "kind": "유적",
-      "source": "https://www.gongju.go.kr/prog/tursmCn/tour/sub02_01_05/view.do?cntno=15"
+      "source": "https://www.gongju.go.kr/prog/tursmCn/tour/sub02_01_05/view.do?cntno=15",
+      "indoor": false
     },
     {
       "region": "단양",
       "name": "도담삼봉",
       "desc": "남한강 한가운데 바위 봉우리 셋이 솟은 명승",
       "kind": "명승",
-      "source": "https://www.danyang.go.kr/tour/1916?action=read&action-value=6e0b0cc3a1053e19956fdd74bb7818b6"
+      "source": "https://www.danyang.go.kr/tour/1916?action=read&action-value=6e0b0cc3a1053e19956fdd74bb7818b6",
+      "indoor": false
     },
     {
       "region": "단양",
       "name": "만천하스카이워크",
       "desc": "백두대간 명산을 사방으로 보는 원형 전망대",
       "kind": "전망대",
-      "source": "https://www.danyang.go.kr/tour/1926?action=read&action-value=91b3aa3cf33d08393bb7577c1d829dcf"
+      "source": "https://www.danyang.go.kr/tour/1926?action=read&action-value=91b3aa3cf33d08393bb7577c1d829dcf",
+      "indoor": false
     },
     {
       "region": "단양",
       "name": "고수동굴",
       "desc": "5억 년 전 퇴적암에 생긴 석회암 동굴",
       "kind": "동굴",
-      "source": "https://www.danyang.go.kr/tour/1930?action=read&action-value=8f84f035acfafe3dda868eee27dc1efc"
+      "source": "https://www.danyang.go.kr/tour/1930?action=read&action-value=8f84f035acfafe3dda868eee27dc1efc",
+      "indoor": true
     },
     {
       "region": "단양",
       "name": "단양구경시장",
       "desc": "단양마늘 먹거리로 이름난 관광형 시장",
       "kind": "시장",
-      "source": "https://www.danyang.go.kr/tour/1944?action=read&action-value=f40c955214202643e20d772efedeebf8"
+      "source": "https://www.danyang.go.kr/tour/1944?action=read&action-value=f40c955214202643e20d772efedeebf8",
+      "indoor": false
     },
     {
       "region": "단양",
       "name": "온달관광지",
       "desc": "온달산성과 온달 설화를 모은 관광지",
       "kind": "유적",
-      "source": "https://www.danyang.go.kr/tour/1926?action=read&action-value=0a06bf9677c7428a5cda2a82695c8088"
+      "source": "https://www.danyang.go.kr/tour/1926?action=read&action-value=0a06bf9677c7428a5cda2a82695c8088",
+      "indoor": false
     },
     {
       "region": "제주",
       "name": "한라산",
       "desc": "백록담 분화구를 품은 남한에서 가장 높은 산",
       "kind": "산",
-      "source": "https://www.jeju.go.kr/geopark/intro/worldnatural/hallasan.htm"
+      "source": "https://www.jeju.go.kr/geopark/intro/worldnatural/hallasan.htm",
+      "indoor": false
     },
     {
       "region": "제주",
       "name": "성산일출봉",
       "desc": "해 뜨는 오름으로 불리는 바닷가 응회구",
       "kind": "오름",
-      "source": "https://www.jeju.go.kr/geopark/intro/worldnatural/seongsan.htm"
+      "source": "https://www.jeju.go.kr/geopark/intro/worldnatural/seongsan.htm",
+      "indoor": false
     },
     {
       "region": "제주",
       "name": "만장굴",
       "desc": "제주에서 가장 큰 2~3층 구조의 용암동굴",
       "kind": "동굴",
-      "source": "https://www.jeju.go.kr/geopark/intro/worldnatural/manganggul.htm"
+      "source": "https://www.jeju.go.kr/geopark/intro/worldnatural/manganggul.htm",
+      "indoor": true
     },
     {
       "region": "제주",
       "name": "우도",
       "desc": "흰 홍조단괴 백사장 서빈백사가 있는 섬",
       "kind": "섬",
-      "source": "https://www.jeju.go.kr/geopark/intro/udo/intro.htm"
+      "source": "https://www.jeju.go.kr/geopark/intro/udo/intro.htm",
+      "indoor": false
     },
     {
       "region": "제주",
       "name": "비자림",
       "desc": "세계적 규모의 비자나무 숲, 천연기념물",
       "kind": "숲",
-      "source": "https://ko.wikipedia.org/wiki/%EC%A0%9C%EC%A3%BC_%ED%8F%89%EB%8C%80%EB%A6%AC_%EB%B9%84%EC%9E%90%EB%82%98%EB%AC%B4_%EC%88%B2"
+      "source": "https://ko.wikipedia.org/wiki/%EC%A0%9C%EC%A3%BC_%ED%8F%89%EB%8C%80%EB%A6%AC_%EB%B9%84%EC%9E%90%EB%82%98%EB%AC%B4_%EC%88%B2",
+      "indoor": false
     }
   ]
 }
